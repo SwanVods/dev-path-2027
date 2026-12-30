@@ -32,13 +32,13 @@ const art = {
   devops: `${legs(46, 74, 104)}${arm('M20 62q-9 4-11 13M100 62q9 4 11 13')}
     <g fill="#6d5aa8">${[0, 45, 90, 135].map((a) => `<rect x="49" y="9" width="22" height="98" rx="7" transform="rotate(${a} 60 58)"/>`).join('')}</g>
     <circle cx="60" cy="58" r="39" fill="#8573c0"/><circle cx="58" cy="56" r="36" fill="#a494da"/><circle cx="60" cy="58" r="27" fill="#f5f0ff"/>${face(60, 57)}`,
-  sre: `${legs(46, 74, 98)}${arm('M20 72q-8 5-8 13M102 70q8 3 10 11')}
+  sre: `${legs(46, 74, 98)}${arm('M16 76q-10 1-12 12M104 78q11 0 12-13')}
     <path d="M32 94a22 22 0 0 1-5-43 30 30 0 0 1 57-8 25 25 0 0 1 6 51z" fill="#6f9fad"/><path d="M32 89a20 20 0 0 1-4-38 30 30 0 0 1 56-8 23 23 0 0 1 4 46z" fill="#f2fafb"/>${face(58, 65, 1.05)}
     <path d="M50 27a12 12 0 0 1 24 0v5H50z" fill="#e4603f"/><path d="M55 27a7 7 0 0 1 6-7" stroke="#ffc3ae" stroke-width="3" stroke-linecap="round" fill="none"/><rect x="45" y="31" width="34" height="7" rx="3.5" fill="${INK}"/><path d="M62 9V4M44 14l-4-4M80 14l4-4" stroke="#f2b134" stroke-width="4" stroke-linecap="round"/>`,
   data: `${legs(46, 74, 104)}${arm('M24 66q-10 0-13 9M96 66q10-2 12-12')}
     <path d="M24 26v62c0 8 16 14 36 14s36-6 36-14V26z" fill="#3f8779"/><path d="M24 26v62c0 8 14 13 30 14 18 0 34-6 34-14V26z" fill="#66b0a0"/>
     <ellipse cx="60" cy="26" rx="36" ry="13" fill="#c5ebe1"/><ellipse cx="60" cy="26" rx="25" ry="7.5" fill="#8fd0c1"/><path d="M24 80c0 8 16 14 36 14s36-6 36-14" fill="none" stroke="#c5ebe1" stroke-width="4"/>${face(57, 60, 1.05)}`,
-  ai: `${legs(46, 74)}${arm('M22 68q-10 3-11 13M98 66q10-4 10-14')}
+  ai: `${legs(46, 74)}${arm('M22 68q-10 3-11 13M97 75q15 0 17-15')}
     <path d="M60 24V11" stroke="${INK}" stroke-width="4"/><path d="M60 0l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill="#f2b134"/>
     <rect x="12" y="46" width="12" height="24" rx="5" fill="#7d62ab"/><rect x="96" y="46" width="12" height="24" rx="5" fill="#7d62ab"/>
     <rect x="20" y="22" width="80" height="76" rx="22" fill="#8a6fb9"/><rect x="20" y="22" width="75" height="72" rx="22" fill="#b096dc"/><rect x="29" y="34" width="60" height="42" rx="15" fill="#4a3548"/>
