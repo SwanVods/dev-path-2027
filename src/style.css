@@ -1,0 +1,78 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-cream: #fff6e2;
+  --color-sand: #fbe8c4;
+  --color-shell: #fffcf4;
+  --color-ink: #4a3548;
+  --color-soft: #79606f;
+  --color-coral: #e4603f;
+  --color-coral-deep: #b5432b;
+  --color-tahu: #cfe6f5;
+  --color-kuasai: #ffd3bd;
+  --color-hafal: #ddd0f3;
+  --color-star: #f2b134;
+  --font-display: 'Mochiy Pop One', 'Baloo 2', ui-rounded, system-ui, sans-serif;
+  --font-body: 'Nunito Variable', Nunito, ui-rounded, system-ui, sans-serif;
+}
+
+@layer base {
+  html { color-scheme: light; scroll-padding-top: 96px; }
+  body { @apply bg-cream font-body text-ink text-[17px] leading-normal antialiased; overflow-x: clip; }
+  h1, h2, h3 { @apply font-display font-normal leading-[1.15] text-balance; }
+  button, summary { cursor: pointer; }
+  :focus-visible { outline: 3px solid var(--color-ink); outline-offset: 3px; }
+  main:focus, h1:focus { outline: none; }
+}
+
+@layer components {
+  .wrap { @apply mx-auto w-full max-w-[1160px] px-4 sm:px-8; }
+
+  /* Tombol dan kartu punya "tebal" di bawah, dan turun saat ditekan. */
+  .chunk {
+    box-shadow: 0 var(--h, 6px) 0 var(--edge, #ecd3a4);
+    transition: transform .12s ease-out, box-shadow .12s ease-out;
+  }
+  button.chunk:hover, a.chunk:hover { transform: translateY(-3px); box-shadow: 0 calc(var(--h, 6px) + 3px) 0 var(--edge, #ecd3a4); }
+  button.chunk:active, a.chunk:active { transform: translateY(var(--h, 6px)); box-shadow: 0 0 0 var(--edge, #ecd3a4); }
+
+  .keycap { position: relative; width: clamp(230px, 27vw, 340px); aspect-ratio: 1 / .92; padding: 0; border: 0; background: none; touch-action: manipulation; }
+  .keycap i { position: absolute; border-radius: 20% / 22%; }
+  .keycap .well { inset: 12% -5% -9%; background: #6b4a5c; border-radius: 22%; }
+  .keycap .side { inset: 8% 0 0; background: var(--color-coral-deep); }
+  .keycap .cap { inset: 0 0 12%; background: var(--color-coral); display: grid; place-items: center; transition: transform .1s ease-out; }
+  .keycap .dish { inset: 5% 8% 13%; background: linear-gradient(#e96a49, #ee7d5d); box-shadow: inset 0 3px 0 #d95534, inset 0 -3px 0 #f59a7e; }
+  .keycap b { position: relative; margin-top: -6%; font: 400 clamp(64px, 8vw, 100px)/1 var(--font-display); letter-spacing: .01em; color: #fff9ea; text-shadow: 0 4px 0 #c04a2e; }
+  .keycap:hover .cap { transform: translateY(-3%); }
+  .keycap:active .cap, .keycap.down .cap { transform: translateY(11%); }
+  .keycap:focus-visible { outline-offset: 22px; border-radius: 22%; }
+
+  .fold { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .22s ease-out; }
+  .fold > div { overflow: hidden; visibility: hidden; transition: visibility .22s; }
+  [aria-expanded='true'] ~ .fold { grid-template-rows: 1fr; }
+  [aria-expanded='true'] ~ .fold > div { visibility: visible; }
+  [aria-expanded='true'] .chev { transform: rotate(180deg); }
+
+  .tick { @apply grid h-11 w-10 shrink-0 cursor-pointer sm:w-11 place-items-center; }
+  .tick span { @apply grid size-7 place-items-center rounded-[10px] border-[3px] border-[#dcc296] bg-white text-transparent transition-colors; }
+  .tick:hover span { border-color: var(--d); }
+  .tick input:checked + span { background: var(--d); border-color: var(--d); color: #fff; }
+  .tick input:focus-visible + span { outline: 3px solid var(--color-ink); outline-offset: 3px; }
+  .topic:has(input:checked) .name { @apply text-soft; }
+
+  .chip { @apply rounded-full px-2 py-0.5 text-[13px] sm:px-2.5 font-extrabold whitespace-nowrap; }
+  .chip-T { background: var(--color-tahu); }
+  .chip-K { background: var(--color-kuasai); }
+  .chip-H { background: var(--color-hafal); }
+
+  .filter { @apply flex min-h-11 items-center gap-1.5 rounded-full px-3.5 text-[15px] font-extrabold whitespace-nowrap transition-colors; }
+  .filter:hover { background: var(--color-sand); }
+  .filter[aria-pressed='true'] { background: var(--color-ink); color: var(--color-cream); }
+}
+
+#iris { position: fixed; inset: 0; z-index: 50; visibility: hidden; pointer-events: none;
+  mask-image: radial-gradient(circle at var(--x, 50%) var(--y, 50%), transparent var(--r, 0px), #000 calc(var(--r, 0px) + 1px)); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after { transition-duration: .01ms !important; animation: none !important; }
+}
