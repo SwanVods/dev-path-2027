@@ -5,9 +5,9 @@ import { mascot } from '../art/mascots.js'
 const REPO = 'https://github.com/SwanVods/dev-path-2027'
 const emoji = (e) => `<span aria-hidden="true">${e}</span>`
 
-export const credit = (edge = '#ecd3a4') => `<div class="mx-auto flex w-fit max-w-full items-center gap-3 rounded-[26px] bg-shell py-2 pr-2 pl-5 text-ink chunk" style="--h:4px;--edge:${edge}">
-  <p class="pr-2 text-sm leading-snug font-semibold sm:text-[15px]"><span class="block">Made by <b class="font-extrabold">Arief G</b> ${emoji('🧑‍💻')}</span><span class="block text-soft">Built with <b class="font-extrabold">Claude AI</b> ${emoji('🤖')}</span></p>
-  <a href="${REPO}" target="_blank" rel="noopener" aria-label="${t().repo}" class="chunk grid size-11 shrink-0 place-items-center rounded-2xl bg-ink text-cream" style="--h:4px;--edge:#241722"><svg viewBox="0 0 24 24" class="size-6" fill="currentColor" aria-hidden="true"><path d="${siGithub.path}"/></svg></a></div>`
+export const credit = (edge = '#ecd3a4') => `<div class="chunk mx-auto flex w-fit max-w-full items-center gap-2 rounded-full bg-shell py-1 pr-1 pl-3.5 text-ink" style="--h:3px;--edge:${edge}">
+  <p class="text-xs font-semibold text-soft">Made by <b class="font-extrabold text-ink">Arief G</b> ${emoji('🧑‍💻')} <span aria-hidden="true">·</span> <span class="inline-block">Built with <b class="font-extrabold text-ink">Claude AI</b> ${emoji('🤖')}</span></p>
+  <a href="${REPO}" target="_blank" rel="noopener" aria-label="${t().repo}" class="relative grid size-7 shrink-0 place-items-center rounded-full bg-ink text-cream transition-transform before:absolute before:-inset-2 hover:scale-110"><svg viewBox="0 0 24 24" class="size-4" fill="currentColor" aria-hidden="true"><path d="${siGithub.path}"/></svg></a></div>`
 
 // Footer dengan bukit kecil dan beberapa maskot yang lagi nongkrong.
 export const meadow = () => `<footer class="relative mt-16 overflow-hidden pt-24 pb-8">
