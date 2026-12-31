@@ -6,7 +6,7 @@ const REPO = 'https://github.com/SwanVods/dev-path-2027'
 const emoji = (e) => `<span aria-hidden="true">${e}</span>`
 
 export const credit = (edge = '#ecd3a4') => `<div class="mx-auto flex w-fit max-w-full items-center gap-3 rounded-[26px] bg-shell py-2 pr-2 pl-5 text-ink chunk" style="--h:4px;--edge:${edge}">
-  <p class="text-sm leading-snug font-semibold sm:text-[15px]">Created by <b class="font-extrabold">Arief G</b> ${emoji('🧑‍💻')} <span class="inline-block">with help from <b class="font-extrabold">Claude AI</b> ${emoji('🤖')},</span> <b class="inline-block font-extrabold">feiralabs ${emoji('🧪')}</b></p>
+  <p class="pr-2 text-sm leading-snug font-semibold sm:text-[15px]"><span class="block">Made by <b class="font-extrabold">Arief G</b> ${emoji('🧑‍💻')}</span><span class="block text-soft">Built with <b class="font-extrabold">Claude AI</b> ${emoji('🤖')}</span></p>
   <a href="${REPO}" target="_blank" rel="noopener" aria-label="${t().repo}" class="chunk grid size-11 shrink-0 place-items-center rounded-2xl bg-ink text-cream" style="--h:4px;--edge:#241722"><svg viewBox="0 0 24 24" class="size-6" fill="currentColor" aria-hidden="true"><path d="${siGithub.path}"/></svg></a></div>`
 
 // Footer dengan bukit kecil dan beberapa maskot yang lagi nongkrong.
